@@ -119,7 +119,7 @@ Recommendations     — Actionable, revenue-focused, prioritized
 ## Project Structure
 
 ```
-atliq-hotels-analysis/
+hotels-revenue-analysis/
 │
 ├── atliq_hotels_analysis.ipynb       ← Main analysis notebook (33 cells)
 │
