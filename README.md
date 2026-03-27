@@ -34,6 +34,34 @@ With **1,34,590 booking records** spanning May to July 2022, this analysis uncov
 
 ---
 
+## Key Visual Insights
+
+###  City-wise Revenue
+![City Revenue](chart1_city_revenue.png)
+
+###  Cancellation by Platform
+![Platform Cancellation](chart2_platform_cancellation.png)
+
+###  Weekend vs Weekday Occupancy
+![Weekend vs Weekday](chart3_weekend_weekday.png)
+
+###  Revenue by Room Type
+![Room Revenue](chart4_room_revenue.png)
+
+###  Rating vs Occupancy
+![Rating vs Occupancy](chart5_rating_vs_occupancy.png)
+
+###  Revenue Loss due to Cancellations
+![Revenue Loss](chart6_revenue_loss.png)
+
+###  Monthly Revenue Trend
+![Monthly Trend](chart7_monthly_trend.png)
+
+###  Luxury vs Business Hotels
+![Luxury vs Business](chart8_luxury_vs_business.png)
+
+---
+
 ## Key Recommendations
 
 **1. Fix the Cancellation Problem First**
